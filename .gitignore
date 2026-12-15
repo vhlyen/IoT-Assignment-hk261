@@ -1,0 +1,8 @@
+# File riêng trên từng máy nạp, không đưa mật khẩu/token vào repo.
+**/include/board_a_secrets.h
+**/include/board_b_secrets.h
+**/.pio/
+**/.vscode/
+**/__pycache__/
+.DS_Store
+*.log

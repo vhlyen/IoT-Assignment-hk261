@@ -1,0 +1,6 @@
+# File cau hinh rieng va thu muc build khong dua len Git.
+.pio/
+.vscode/
+include/board_b_secrets.h
+.DS_Store
+__pycache__/

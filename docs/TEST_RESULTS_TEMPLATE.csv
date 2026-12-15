@@ -1,0 +1,11 @@
+﻿ID,Ngày giờ,Firmware A,Firmware B,Điều kiện mạng/phần cứng,Lần đo,Thao tác,Kết quả thực tế,Độ trễ ms,Đạt/chưa đạt,Link minh chứng,Ghi chú
+P01,,,,,,Quạt self-test,,,,,
+A02,,,,,,DHT20 thật,,,,,
+B01,,,,,,RPC Manual ON/OFF,,,,,
+E01,,,,,,Auto sequence,,,,,
+E03,,,,,,Timeout15s,,,,,
+N01,,,,,,Web mấtserver,,,,,
+C01,,,,,,Tạo alarm,,,,,
+C03,,,,,,Thông báo,,,,,
+O01,,,,,,OTA1.0.0->1.1.0,,,,,
+M01,,,,,,Modbus nếu có,,,,,
